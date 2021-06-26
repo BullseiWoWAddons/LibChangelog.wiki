@@ -2,16 +2,16 @@ Creates a simple Blizzlike frame for your changelog.
 
  
 
-## Usage
+# Usage
  
 
 local LibChangelog = LibStub("LibChangelog")
  
 
-### Methods
+## Methods
  
 
-LibChangelog:Register(addonName, changelogTable, savedVariablesTable, lastReadVersionKey, onlyShowWhenNewVersionKey)
+### LibChangelog:Register(addonName, changelogTable, savedVariablesTable, lastReadVersionKey, onlyShowWhenNewVersionKey)
  
 
 Description: Registers your changelog table and creates 
@@ -27,12 +27,12 @@ Arguments:
 
  
 
-LibChangelog:ShowChangelog(addonName)
+####  LibChangelog:ShowChangelog(addonName)
 Arguments:
 
 addonName: string, the name of your addon, same as you used in :Register()
  
-### Example
+## Working Example
 
 ```
 local addonName, Data = ...
