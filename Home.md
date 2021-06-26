@@ -91,6 +91,6 @@ local changelog = {
         } 
     }
 } 
-LibChangelog:Register(addonName, changelog, savedVariables, "2.0", "lastReadVersion", "onlyShowWhenNewVersion") LibChangelog:ShowChangelog(addonName)
+LibChangelog:Register(addonName, changelog, savedVariables, "lastReadVersion", "onlyShowWhenNewVersion") LibChangelog:ShowChangelog(addonName)
 ```
  
