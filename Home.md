@@ -68,7 +68,8 @@ local changelog = {
             Changes = { 
                 "change 1", 
                 "Change 2" 
-            }, Bugfixes = { 
+            }, 
+            Bugfixes = { 
                 "Bugfix 1", 
                 "Bugfix 2" 
             } 
