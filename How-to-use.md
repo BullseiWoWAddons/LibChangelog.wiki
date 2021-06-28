@@ -37,7 +37,7 @@ addonName: string, the name of your addon, same as you used in :Register()
 
 ```
 local addonName, Data = ...
-local LibChangelog = LibStub("LibChangelog-1.0")
+local LibChangelog = LibStub("LibChangelog")
 local savedVariables = {} --Just for demonstration purpose, you would use your own saved variables table here
 
 
