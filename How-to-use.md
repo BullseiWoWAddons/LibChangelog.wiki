@@ -20,7 +20,7 @@ Arguments:
 
 * addonName: string, the name of your addon, used to store the data internally and to show the changelog frame via :Display()
 * changelogTable: table, Your changelog table (changelogTable[1] must be the entry/sub table for the newest version)
-* savedVariablesTable: table, a reference to your saved variables, this will be used to save the last read version and wheter or not the user only wants to see the frame if there is a new version
+* savedVariablesTable: table, a reference to your saved variables, this will be used to save the last read version and whether or not the user only wants to see the frame if there is a new version
 * lastReadVersionKey:  string,will be accessed like savedVariablesTable[lastReadVersionKey]       The last version the user has read, the addon will gray out entrys for older versions 
 * onlyShowWhenNewVersionKey: string,   will be accessed like savedVariablesTable[onlyShowWhenNewVersionKey]  when true the addon will only show the changelog frame when there is a unread entry in the changelogTable
 * texts (optional): table of the following format {title = "title of the frame", onlyShowWhenNewVersion = "Text for the check button to only show the frame after an update"}
@@ -28,7 +28,7 @@ Arguments:
 
  
 
-####  LibChangelog:ShowChangelog(addonName)
+###  LibChangelog:ShowChangelog(addonName)
 Arguments:
 
 addonName: string, the name of your addon, same as you used in :Register()
